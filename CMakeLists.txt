@@ -11,6 +11,7 @@ find_package(catkin REQUIRED COMPONENTS
   roscpp
   std_msgs
   message_generation
+  message_runtime
 )
 
 ## System dependencies are found with CMake's conventions
@@ -47,11 +48,11 @@ find_package(catkin REQUIRED COMPONENTS
 ##   * add every package in MSG_DEP_SET to generate_messages(DEPENDENCIES ...)
 
 ## Generate messages in the 'msg' folder
-# add_message_files(
-#   FILES
-#   Message1.msg
-#   Message2.msg
-# )
+#add_message_files(
+#  FILES
+#  AvanzaDist.msg
+#  GiraAng.msg
+#)
 
 ## Generate services in the 'srv' folder
 add_service_files(
@@ -139,6 +140,8 @@ add_executable(ejercicio_2 src/scripts/ejercicio_2.cpp)
 add_executable(ejercicio_4 src/scripts/ejercicio_4.cpp)
 add_executable(ejercicio_6 src/scripts/ejercicio_6.cpp)
 add_executable(ejercicio_7 src/scripts/ejercicio_7.cpp)
+add_executable(ejercicio_8 src/scripts/ejercicio_8.cpp)
+add_executable(ejercicio_9 src/scripts/ejercicio_9.cpp)
 add_executable(avanza_dist_server src/scripts/avanza_dist_server.cpp)
 add_executable(gira_ang_server src/scripts/gira_ang_server.cpp)
 
@@ -153,6 +156,8 @@ add_executable(gira_ang_server src/scripts/gira_ang_server.cpp)
 add_dependencies(avanza_dist_server ${${PROJECT_NAME}_EXPORTED_TARGETS} ${catkin_EXPORTED_TARGETS})
 add_dependencies(gira_ang_server ${${PROJECT_NAME}_EXPORTED_TARGETS} ${catkin_EXPORTED_TARGETS})
 add_dependencies(ejercicio_7 ${${PROJECT_NAME}_EXPORTED_TARGETS} ${catkin_EXPORTED_TARGETS})
+add_dependencies(ejercicio_4 ${${PROJECT_NAME}_EXPORTED_TARGETS} ${catkin_EXPORTED_TARGETS})
+add_dependencies(ejercicio_6 ${${PROJECT_NAME}_EXPORTED_TARGETS} ${catkin_EXPORTED_TARGETS})
 
 ## Specify libraries to link a library or executable target against
 target_link_libraries(ejercicio_0
@@ -168,6 +173,12 @@ target_link_libraries(ejercicio_6
   ${catkin_LIBRARIES}
 )
 target_link_libraries(ejercicio_7
+  ${catkin_LIBRARIES}
+)
+target_link_libraries(ejercicio_8
+  ${catkin_LIBRARIES}
+)
+target_link_libraries(ejercicio_9
   ${catkin_LIBRARIES}
 )
 target_link_libraries(avanza_dist_server
