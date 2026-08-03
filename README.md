@@ -339,16 +339,16 @@ Además, una mala calidad de las lecturas del sensor LiDAR puede afectar la dete
 
 Demostración del comportamiento del robot evitando obstáculos mediante sensores láser.
 
-- Gazebo (simulación): [https://drive.google.com/file/d/12Mita7i3JCLjHrU61WMfbzOwsc-9RB3I/view?usp=drive_link]
-- Robot real: [https://drive.google.com/file/d/1owIBdstKSWCEVd17y_ucFUp2hV38s-KL/view?usp=drive_link]
+- [Video en Gazebo (simulación)](https://drive.google.com/file/d/12Mita7i3JCLjHrU61WMfbzOwsc-9RB3I/view?usp=drive_link)
+- [Video con robot real](https://drive.google.com/file/d/1owIBdstKSWCEVd17y_ucFUp2hV38s-KL/view?usp=drive_link)
 
 
 ### Ejercicio 9 - Estacionamiento autónomo
 
 Demostración del algoritmo de estacionamiento autónomo utilizando información del entorno.
 
-- Gazebo (simulación): [https://drive.google.com/file/d/1kr8UTI484Iw0rZ13UvbQRDrwgRX6tQaa/view?usp=drive_link]
-- Robot real: [https://drive.google.com/file/d/1m9XzO7DGSwtR6gfYEtE4bNl-J0v5d64m/view?usp=drive_link]
+- [Video en Gazebo (simulación)](https://drive.google.com/file/d/1kr8UTI484Iw0rZ13UvbQRDrwgRX6tQaa/view?usp=drive_link)
+- [Video con robot real](https://drive.google.com/file/d/1m9XzO7DGSwtR6gfYEtE4bNl-J0v5d64m/view?usp=drive_link)
 
 ---
 
