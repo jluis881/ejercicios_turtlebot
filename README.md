@@ -25,18 +25,6 @@ tf
 ejercicios_turtlebot
 ```
 
-Compilar el paquete:
-
-```bash
-catkin_make
-```
-
-Activar el entorno:
-
-```bash
-source devel/setup.bash
-```
-
 ---
 
 # Estructura del proyecto
@@ -298,37 +286,6 @@ Recibe un ángulo y ejecuta una rotación.
 
 ---
 
-# Controladores utilizados
-
-## Control proporcional lineal
-
-La velocidad se calcula como:
-
-[
-v=K_p e
-]
-
-donde:
-
-* `e` es el error de distancia.
-* `Kp` es la ganancia proporcional.
-
----
-
-## Control proporcional angular
-
-Para giros:
-
-[
-\omega=K_p e_\theta
-]
-
-donde:
-
-* `eθ` es el error angular.
-
----
-
 # Sensores utilizados
 
 ## Odometría
@@ -376,41 +333,22 @@ Además, una mala calidad de las lecturas del sensor LiDAR puede afectar la dete
 
 ---
 
-# Ejecución
+## Videos de demostración
 
-Ejemplo:
+### Ejercicio 8 - Detección y evasión de obstáculos
 
-Abrir ROS:
+Demostración del comportamiento del robot evitando obstáculos mediante sensores láser.
 
-```bash
-roscore
-```
+- Gazebo (simulación): [https://drive.google.com/file/d/12Mita7i3JCLjHrU61WMfbzOwsc-9RB3I/view?usp=drive_link]
+- Robot real: [https://drive.google.com/file/d/1owIBdstKSWCEVd17y_ucFUp2hV38s-KL/view?usp=drive_link]
 
-Ejecutar simulación:
 
-```bash
-roslaunch <paquete> <archivo.launch>
-```
+### Ejercicio 9 - Estacionamiento autónomo
 
-Ejecutar un nodo:
+Demostración del algoritmo de estacionamiento autónomo utilizando información del entorno.
 
-```bash
-rosrun ejercicios_turtlebot ejercicio_0
-```
-
-Ejecutar servicios:
-
-Terminal 1:
-
-```bash
-rosrun ejercicios_turtlebot avanza_dist_server
-```
-
-Terminal 2:
-
-```bash
-rosrun ejercicios_turtlebot gira_ang_server
-```
+- Gazebo (simulación): [https://drive.google.com/file/d/1kr8UTI484Iw0rZ13UvbQRDrwgRX6tQaa/view?usp=drive_link]
+- Robot real: [https://drive.google.com/file/d/1m9XzO7DGSwtR6gfYEtE4bNl-J0v5d64m/view?usp=drive_link]
 
 ---
 
